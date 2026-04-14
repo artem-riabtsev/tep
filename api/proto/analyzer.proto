@@ -1,0 +1,25 @@
+syntax = "proto3";
+
+package analyzer;
+
+option go_package = "api/proto";
+
+service AnalyzerService {
+  rpc Analyze (AnalyzeRequest) returns (AnalyzeResponse);
+}
+
+message AnalyzeRequest {
+  string config = 1;
+  string format = 2;
+}
+
+message Issue {
+  string severity = 1;
+  string rule_name = 2;
+  string description = 3;
+  string recommendation = 4;
+}
+
+message AnalyzeResponse {
+  repeated Issue issues = 1;
+}

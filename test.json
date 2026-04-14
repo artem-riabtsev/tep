@@ -1,0 +1,7 @@
+{
+  "log": {"level": "debug"},
+  "password": "secret",
+  "host": "0.0.0.0",
+  "tls": {"enabled": false},
+  "storage": {"digest-algorithm": "md5"}
+}
